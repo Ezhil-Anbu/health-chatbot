@@ -1,2 +1,2 @@
-# health-chatbot
-Simple Health Chatbot is a beginner-friendly AI-based chatbot built using Python that helps users with basic health-related queries such as BMI calculation, general health tips, symptom-based suggestions, and wellness guidance.
+Health chatbot — An AI-powered assistant that checks symptoms, suggests possible conditions, and provides basic health advice and precautions. Built as an educational tool, it uses modern language models to answer questions on diseases, wellness, nutrition, and more — always reminding users to consult a real doctor.
+
